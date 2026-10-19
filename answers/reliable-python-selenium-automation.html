@@ -29,7 +29,7 @@
       <p class="kicker">Python automation · Practical answer</p>
       <h1>How do you make Selenium automation <em>recover from network interruptions?</em></h1>
       <p class="dek">Treat browser automation as a recoverable workflow, not one fragile sequence of clicks.</p>
-      <div class="meta"><span>By Anhaj Uwaisulkarni</span><time datetime="2026-09-07">Updated 7 September 2026</time><span>7 min read</span></div>
+      <div class="meta"><span>By <a href="/" rel="author">Anhaj Uwaisulkarni</a></span><time datetime="2026-09-07">Updated 7 September 2026</time><span>7 min read</span></div>
 
       <section class="answer" aria-label="Direct answer"><strong>Direct answer</strong><p>Use explicit waits for observable page states, split the workflow into idempotent business steps, save a checkpoint after each completed step and retry only transient failures with bounded exponential backoff. If the WebDriver session is unhealthy, quit it, create a clean browser and resume from the last verified checkpoint.</p></section>
 

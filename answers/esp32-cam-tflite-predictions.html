@@ -29,7 +29,7 @@
       <p class="kicker">Edge AI · Practical answer</p>
       <h1>Why does an ESP32-CAM model return <em>wrong or constant predictions?</em></h1>
       <p class="dek">The model is often fine. The usual failure is a mismatch between the camera frame and the tensor the model was trained to receive.</p>
-      <div class="meta"><span>By Anhaj Uwaisulkarni</span><time datetime="2026-09-01">Updated 1 September 2026</time><span>6 min read</span></div>
+      <div class="meta"><span>By <a href="/" rel="author">Anhaj Uwaisulkarni</a></span><time datetime="2026-09-01">Updated 1 September 2026</time><span>6 min read</span></div>
 
       <section class="answer" aria-label="Direct answer"><strong>Direct answer</strong><p>Check four things first: the camera buffer must contain decoded pixels rather than JPEG bytes; its width, height and channel order must match the input tensor; preprocessing must match training; and quantized inputs must use the model’s scale and zero point. Validate the same TFLite model on a computer before flashing it.</p></section>
 
