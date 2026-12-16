@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moving a YOLO counting system to NVIDIA Jetson | Anhaj Uwaisulkarni</title>
+  <meta name="description" content="Anhaj Uwaisulkarni on industrial coconut counting with YOLO, photoelectric sensing and the camera, ARM and CUDA issues involved in moving from Windows to Jetson.">
+  <meta name="author" content="Anhaj Uwaisulkarni">
+  <link rel="canonical" href="https://anhaj0.github.io/projects/industrial-computer-vision.html">
+  <link rel="stylesheet" href="/portfolio.css">
+  <link rel="icon" href="/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://anhaj0.github.io/projects/industrial-computer-vision.html">
+  <meta property="og:title" content="Industrial computer vision on NVIDIA Jetson">
+  <meta property="og:description" content="How I moved a YOLO counting system from Windows to Jetson at EVOQ Systems.">
+  <meta property="og:image" content="https://anhaj0.github.io/anhaj-uwaisulkarni-og.png">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"TechArticle",
+    "headline":"Industrial computer vision on NVIDIA Jetson",
+    "mainEntityOfPage":"https://anhaj0.github.io/projects/industrial-computer-vision.html",
+    "datePublished":"2026-12-16",
+    "inLanguage":"en",
+    "author":{"@type":"Person","@id":"https://anhaj0.github.io/#person","name":"Anhaj Uwaisulkarni","url":"https://anhaj0.github.io/"}
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header shell">
+    <a class="wordmark" href="/">Anhaj Uwaisulkarni</a>
+    <a href="/#work">← Portfolio</a>
+  </header>
+  <main class="shell study">
+    <article>
+      <p class="kicker">EVOQ Systems · 16 December 2026</p>
+      <h1>Industrial computer vision on NVIDIA Jetson</h1>
+      <p class="hero-intro">A coconut can appear in several consecutive frames. Counting every detection would count the same coconut more than once.</p>
+      <p>During my computer vision internship at EVOQ Systems, I combined a YOLO detector with a photoelectric sensor to measure throughput on a production line. The counting system reached 98% accuracy at about 20 frames per second. My next task was to move the application from Windows to an NVIDIA Jetson.</p>
+      <h2>What does one count mean?</h2>
+      <p>The camera shows what is in view. A photoelectric sensor gives a separate signal as an object passes a point on the line. The number that matters to an operator is how many items passed that point during a given period.</p>
+      <p>For example, at 20 frames per second, an item visible for half a second could appear in ten frames. Those ten observations still represent one item. That distinction is why I separate counting accuracy from frame rate. Neither number tells you how many coconuts the line processes per minute.</p>
+      <h2>Moving from Windows to Jetson</h2>
+      <p>I had to resolve three issues during the move. Each one has a different symptom, so I’d check them separately when taking a similar application to another device.</p>
+      <h3>1. ARM and CUDA compatibility</h3>
+      <p>The Jetson uses an ARM processor. A package that works on a Windows development machine may have no compatible binary for the board. Check the board’s JetPack and CUDA versions alongside the inference library, then run a known image through the model.</p>
+      <h3>2. Camera connectivity</h3>
+      <p>A saved image can pass through the model even when the camera is unavailable. Test capture on its own and inspect the frames the device actually receives. That separates a connection or image format issue from a detection problem.</p>
+      <h3>3. Inference on the device</h3>
+      <p>Once capture and inference work separately, test the complete path with live input. Compare the count over a fixed interval with a manual tally and record frame rate separately. If the totals disagree, review examples of missed or repeated items before changing the model.</p>
+      <p class="study-note">The figures above describe the original project. They are not a separate Jetson benchmark or a guarantee for other production lines.</p>
+      <p>By <a href="/" rel="author">Anhaj Uwaisulkarni</a> · <a href="/Anhaj-Uwaisulkarni-CV.pdf">View CV</a></p>
+    </article>
+  </main>
+  <footer class="shell footer"><a href="/projects/buslink.html">Next project · BusLink →</a><a href="/#projects">All projects</a></footer>
+</body>
+</html>

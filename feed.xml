@@ -7,6 +7,13 @@
     <language>en</language>
     <atom:link href="https://anhaj0.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Industrial computer vision on NVIDIA Jetson</title>
+      <link>https://anhaj0.github.io/projects/industrial-computer-vision.html</link>
+      <guid>https://anhaj0.github.io/projects/industrial-computer-vision.html</guid>
+      <pubDate>Wed, 16 Dec 2026 11:00:00 GMT</pubDate>
+      <description>Moving a YOLO coconut counting application from Windows to Jetson and separating counting accuracy from frame rate.</description>
+    </item>
+    <item>
       <title>BusLink: From ESP32-CAM to a Live Transit Dashboard</title>
       <link>https://anhaj0.github.io/projects/buslink.html</link>
       <guid>https://anhaj0.github.io/projects/buslink.html</guid>

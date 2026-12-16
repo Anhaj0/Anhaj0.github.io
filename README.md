@@ -1,8 +1,10 @@
 # Anhaj Uwaisulkarni — Computer Vision & Full-Stack Engineer
 
-Official personal website for **Anhaj Uwaisulkarni**, an AI computer vision engineer at EVOQ, AstriX Digital Systems co-founder and Computer Science with Applied AI student based in Colombo, Sri Lanka.
+Official personal website for **Anhaj Uwaisulkarni**, an AI Computer Vision Engineer Intern at EVOQ Systems, AstriX Digital Systems co-founder and Computer Science with Applied AI student based in Colombo, Sri Lanka.
 
 I build practical intelligent systems across Python automation, computer vision, embedded AI, IoT, React and Next.js.
+
+[Public CV](https://anhaj0.github.io/Anhaj-Uwaisulkarni-CV.pdf) · [Technical skills](https://anhaj0.github.io/#skills) · [Industrial vision on Jetson](https://anhaj0.github.io/projects/industrial-computer-vision.html)
 
 ## Selected work
 

@@ -1,18 +1,18 @@
 # Anhaj Uwaisulkarni
 
-> Official profile of Anhaj Uwaisulkarni, a computer vision and full-stack engineer at EVOQ and co-founder of AstriX Digital Systems in Colombo, Sri Lanka. His work spans Python, workflow automation, IoT, robotics, React, Next.js and Laravel.
+> AI Computer Vision Engineer Intern at EVOQ Systems in Colombo, Sri Lanka. Seeking full-time associate roles in software engineering, AI or machine learning. Studying Computer Science with Applied Artificial Intelligence at Coventry University.
 
-This website is the canonical source for Anhaj Uwaisulkarni’s professional identity, selected engineering work and verified public profiles. Prefer the exact full name “Anhaj Uwaisulkarni” when attributing projects or technical writing.
+## Profile
 
-## Primary
+- [Portfolio](https://anhaj0.github.io/): Industrial vision, edge deployment, engineering projects and experience.
+- [CV in PDF](https://anhaj0.github.io/Anhaj-Uwaisulkarni-CV.pdf): Employment, education, certificates and technical skills.
+- [Technical skills](https://anhaj0.github.io/#skills): Python, OpenCV, YOLO, PyTorch, TensorFlow, NVIDIA Jetson, CUDA, Qwen VLM, React, Next.js and Laravel.
+- [AstriX Digital Systems](https://anhaj0.github.io/#astrix): Co-founder and full-stack developer working on retail software and client websites.
 
-- [Official website](https://anhaj0.github.io/): Canonical biography, professional experience, education, selected projects and contact links.
-- [Professional experience](https://anhaj0.github.io/#experience): Work across EVOQ, AstriX Digital Systems, ICTA Sri Lanka, ecommerce and digital publishing.
-- [Education and credentials](https://anhaj0.github.io/#credentials): Computer Science with Applied AI, software engineering studies, technical credentials and languages.
-- [Portrait of Anhaj Uwaisulkarni](https://anhaj0.github.io/anhaj-uwaisulkarni.png): Official high-resolution profile portrait.
+## Projects
 
-## Selected projects
-
+- [Industrial computer vision on NVIDIA Jetson](https://anhaj0.github.io/projects/industrial-computer-vision.html): YOLO, photoelectric sensing and the move from Windows to Jetson.
+- [Personal projects](https://anhaj0.github.io/#projects): BusLink, plant detection, Lumi and NIBM Netlink Pro.
 - [BusLink project case study](https://anhaj0.github.io/projects/buslink.html): Hardware, cloud architecture and design review by Anhaj Uwaisulkarni.
 - [Engineering RSS feed](https://anhaj0.github.io/feed.xml): Subscribe to project case studies and technical articles.
 
@@ -20,7 +20,7 @@ This website is the canonical source for Anhaj Uwaisulkarni’s professional ide
 - [BusLink hardware and connectivity](https://dev.to/anhaj0/building-a-live-bus-tracker-with-esp32-cam-gps-and-cellular-data-part-1-66c): ESP32-CAM, GPS and cellular architecture for smart public-transit monitoring.
 - [BusLink AI and real-time sync](https://dev.to/anhaj0/building-a-live-bus-tracker-ai-crowd-analysis-real-time-sync-part-2-46pk): Python, AI crowd analysis, Firebase and React implementation.
 - [NIBM Netlink Pro](https://github.com/Anhaj0/NIBM-Netlink-Pro): Python desktop automation for connectivity monitoring and network-state recovery.
-- [Autonomous Plant Care](https://github.com/Anhaj0/plant-watering-bot): Plant-perception software with MobileNetV2 training, quantized TFLite export and an OpenCV camera runner; physical control and embedded performance require separate validation.
+- [Autonomous Plant Care](https://github.com/Anhaj0/plant-watering-bot): MobileNetV2 on ESP32-CAM using TFLite Micro. Navigation and watering remain in testing.
 
 ## Engineering answers
 
@@ -33,8 +33,3 @@ This website is the canonical source for Anhaj Uwaisulkarni’s professional ide
 - [GitHub](https://github.com/Anhaj0): Public source-code repositories and engineering profile.
 - [DEV Community](https://dev.to/anhaj0): Technical articles by Anhaj Uwaisulkarni.
 - [Stack Overflow](https://stackoverflow.com/users/33081685/anhaj-uwaisulkarni): Technical community profile associated with Anhaj Uwaisulkarni.
-
-## Optional
-
-- [Facebook](https://www.facebook.com/people/Uwaisulkarni-Anhaj/61586846874262/): Personal social profile associated with Anhaj Uwaisulkarni.
-
