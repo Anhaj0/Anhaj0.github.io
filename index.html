@@ -12,21 +12,21 @@
   <link rel="canonical" href="https://anhaj0.github.io/">
   <link rel="alternate" type="application/rss+xml" title="Engineering writing by Anhaj Uwaisulkarni" href="/feed.xml">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preload" as="image" href="/anhaj-uwaisulkarni-640.avif" type="image/avif" fetchpriority="high" imagesrcset="/anhaj-uwaisulkarni-320.avif 320w, /anhaj-uwaisulkarni-640.avif 640w" imagesizes="(max-width: 700px) 104px, 360px">
+  <link rel="preload" as="image" href="/anhaj-portrait.webp" type="image/webp" fetchpriority="high">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://anhaj0.github.io/">
   <meta property="og:site_name" content="Anhaj Uwaisulkarni">
   <meta property="og:title" content="Anhaj Uwaisulkarni | Computer Vision, Edge AI &amp; Software Engineering">
   <meta property="og:description" content="Anhaj Uwaisulkarni, Colombo, Sri Lanka. Industrial computer vision with Python, YOLO and NVIDIA Jetson. Projects, experience and CV for associate engineering roles.">
-  <meta property="og:image" content="https://anhaj0.github.io/anhaj-uwaisulkarni-og.png">
+  <meta property="og:image" content="https://anhaj0.github.io/anhaj-uwaisulkarni.png">
   <meta property="og:image:alt" content="Portrait of Anhaj Uwaisulkarni, computer vision and full-stack engineer">
   <meta property="profile:first_name" content="Anhaj">
   <meta property="profile:last_name" content="Uwaisulkarni">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Anhaj Uwaisulkarni | Computer Vision, Edge AI &amp; Software Engineering">
   <meta name="twitter:description" content="Anhaj Uwaisulkarni, Colombo, Sri Lanka. Industrial computer vision with Python, YOLO and NVIDIA Jetson. Projects, experience and CV for associate engineering roles.">
-  <meta name="twitter:image" content="https://anhaj0.github.io/anhaj-uwaisulkarni-og.png">
-  <link rel="stylesheet" href="/portfolio.css">
+  <meta name="twitter:image" content="https://anhaj0.github.io/anhaj-uwaisulkarni.png">
+  <link rel="stylesheet" href="/portfolio.css?v=portrait">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -186,53 +186,43 @@
 </head>
 <body>
   <main>
-    <header class="site-header shell">
-      <a class="wordmark" href="#top" aria-label="Anhaj Uwaisulkarni, home">Anhaj U.</a>
+    <header class="site-header shell" id="top">
       <nav aria-label="Main navigation">
         <a href="#work">Projects</a>
         <a href="#skills">Skills</a>
         <a href="#experience">Experience</a>
+        <a href="#credentials">Education</a>
         <a href="#answers">Writing</a>
       </nav>
-      <a class="header-link" href="mailto:anhaj02003@gmail.com">Contact <span aria-hidden="true">↗</span></a>
+      <a class="header-link" href="mailto:anhaj02003@gmail.com">anhaj02003@gmail.com</a>
     </header>
-    <section class="hero shell" id="top">
+    <section class="hero shell" aria-labelledby="name">
+      <img class="portrait" src="/anhaj-portrait.webp" width="800" height="800" alt="Anhaj Uwaisulkarni" fetchpriority="high">
       <div class="hero-copy">
-        <p class="kicker">Computer vision &amp; edge AI · Colombo, Sri Lanka</p>
-        <h1>Anhaj <br>Uwaisulkarni</h1>
-        <p class="hero-intro">During my internship at EVOQ Systems, I built software to measure garments and count coconuts on a production line. I use Python, OpenCV and YOLO to build vision applications for NVIDIA Jetson.</p>
-        <p class="seeking">I’m looking for a full-time associate role in machine learning, AI or software engineering.</p>
+        <h1 id="name">Anhaj Uwaisulkarni</h1>
+        <p class="byline">AI Computer Vision Engineer Intern at EVOQ Systems <span>· Colombo, Sri Lanka</span></p>
+        <p class="hero-intro">I build camera systems for factories. My work ranges from training YOLO models in Python to getting them running on NVIDIA Jetson hardware.</p>
+        <p class="seeking">I’m looking for a full-time associate role in AI, machine learning or software engineering.</p>
         <div class="hero-actions">
-          <a class="cv" href="/Anhaj-Uwaisulkarni-CV.pdf" download>Download CV ↓ <small>PDF</small></a>
-          <a href="https://github.com/Anhaj0" rel="me">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/anhaj-uwaisulkarni" rel="me">LinkedIn ↗</a>
+          <a class="cv" href="/Anhaj-Uwaisulkarni-CV.pdf" download>Download CV (PDF)</a>
+          <a href="https://github.com/Anhaj0" rel="me">GitHub</a>
+          <a href="https://www.linkedin.com/in/anhaj-uwaisulkarni" rel="me">LinkedIn</a>
         </div>
       </div>
-      <div class="portrait-wrap">
-        <div class="portrait-frame">
-          <picture>
-            <source type="image/avif" srcset="/anhaj-uwaisulkarni-320.avif 320w, /anhaj-uwaisulkarni-640.avif 640w" sizes="(max-width: 700px) 104px, 360px">
-            <source type="image/webp" srcset="/anhaj-uwaisulkarni-320.webp 320w, /anhaj-uwaisulkarni-640.webp 640w" sizes="(max-width: 700px) 104px, 360px">
-            <img src="/anhaj-uwaisulkarni-640.webp" width="640" height="640" alt="Anhaj Uwaisulkarni, computer vision and software engineer" fetchpriority="high" decoding="async">
-          </picture>
-        </div>
-        </div>
     </section>
     <section class="section shell" id="work">
       <h2>Industrial computer vision</h2>
       <div class="results">
         <article>
-          <h3>Garment measurement</h3>
-          <p class="figure">20 s → 2 s <span>per garment</span></p>
-          <p>I used an industrial camera to measure garment dimensions. The system cut processing time by 90% while maintaining 99% measurement accuracy.</p>
+          <h3>Measuring garments in two seconds</h3>
+          <p>I built a system that measures garment dimensions with an industrial camera. It brought the time per garment down from 20 seconds to 2 while maintaining 99% accuracy.</p>
         </article>
         <article>
           <h3>Counting coconuts on a production line</h3>
-          <p class="figure">98% <span>counting accuracy</span></p>
-          <p>I paired a YOLO detector with a photoelectric sensor to count coconuts at about 20 frames per second. I then moved the Windows application to NVIDIA Jetson.</p>
+          <p>I paired a YOLO detector with a photoelectric sensor. The system reached 98% counting accuracy at about 20 frames per second. I then moved it from Windows to NVIDIA Jetson.</p>
+          <a class="more" href="/projects/industrial-computer-vision.html">Read the Jetson case study&nbsp;→</a>
         </article>
       </div>
-      <a class="more" href="/projects/industrial-computer-vision.html">Read the Jetson case study&nbsp;→</a>
     </section>
     <section class="section shell" id="projects">
       <h2>Personal projects</h2>
